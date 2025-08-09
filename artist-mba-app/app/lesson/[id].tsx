@@ -20,7 +20,7 @@ export default function LessonDetailScreen() {
 
   return (
     <ThemedView style={styles.container}>
-      <ThemedText type="title" style={styles.title}>{lesson.title}</TheThemedText>
+      <ThemedText type="title" style={styles.title}>{lesson.title}</ThemedText>
       <ThemedText style={styles.content}>{lesson.content}</ThemedText>
     </ThemedView>
   );
